@@ -1,0 +1,13 @@
+# Jangan upload file rahasia
+.env
+
+# Jangan upload folder dependensi
+node_modules/
+
+# File log atau cache
+*.log
+.cache/
+
+# File sementara dari VS Code
+.vscode/
+.DS_Store
